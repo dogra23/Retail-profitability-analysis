@@ -46,11 +46,10 @@ round(avg(discount),3) as avg_discount,
 round((sum(shipping_cost) / sum(sales))*100,2) as shipping_cost_pct,
 round((sum(profit) / sum(sales))*100,2) as profit_percentage
 from order_view
--- where date_format(order_date, '%m') in (3,5,6,11)
 group by month
 order by month;
 
--- conclusion is that my hypothesis about discount is wrong, Shipping cost is the reason for declining profit% but not the only reason with discount being secondary driver
+-- conclusion is that my hypothesis about discount is wrong, Shipping cost is the reason for declining profit% but not the only reason, with discount being secondary driver
 -- lets go deep and understand where shipping cost and discount is hurting the most
 
 SELECT
@@ -99,32 +98,6 @@ SELECT
 FROM order_view
 GROUP BY Market, Category
 ORDER BY Market, profit_margin_pct DESC;
-
-
-SELECT 
-    ao.Market,
-    ao.Category,
-    ROUND(SUM(ao.sales), 2) AS total_sales,
-    ROUND(SUM(ao.sales) / mt.market_total * 100, 2) AS pct_of_market_sales
-FROM order_view ao
-JOIN (
-    SELECT 
-        Market, 
-        SUM(sales) AS market_total
-    FROM order_view
-    GROUP BY Market
-) mt ON ao.Market = mt.Market
-GROUP BY ao.Market, ao.Category, mt.market_total
-ORDER BY ao.Market, pct_of_market_sales DESC;
-
-
-
-
-
-
-
-
-
 
 
 
