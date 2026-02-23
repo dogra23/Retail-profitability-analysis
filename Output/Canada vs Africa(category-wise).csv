@@ -1,0 +1,22 @@
+market,category,total_sales,total_profit,profit_margin_pct
+Africa,Technology,322367.04,44129.34,13.69
+Africa,"Office Supplies",266755.70,28479.79,10.68
+Africa,Furniture,194650.63,16262.00,8.35
+APAC,Technology,1357490.80,204593.82,15.07
+APAC,"Office Supplies",884321.08,105509.91,11.93
+APAC,Furniture,1343934.71,125896.32,9.37
+Canada,Technology,26298.81,7246.62,27.55
+Canada,"Office Supplies",30034.08,7957.53,26.50
+Canada,Furniture,10595.28,2613.24,24.66
+EMEA,Technology,300854.54,17494.37,5.81
+EMEA,"Office Supplies",276686.08,14869.40,5.37
+EMEA,Furniture,228620.73,11534.13,5.05
+EU,"Office Supplies",1046308.53,159706.18,15.26
+EU,Technology,1112679.50,144272.57,12.97
+EU,Furniture,779103.35,68849.90,8.84
+LATAM,"Office Supplies",563920.71,79459.05,14.09
+LATAM,Technology,788713.97,100586.87,12.75
+LATAM,Furniture,811970.64,41597.72,5.12
+US,Technology,836154.10,145455.66,17.40
+US,"Office Supplies",719046.99,122490.88,17.04
+US,Furniture,741999.98,18451.25,2.49
